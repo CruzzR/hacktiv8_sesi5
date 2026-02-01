@@ -1,0 +1,9 @@
+body { font-family: sans-serif; background: #f4f4f9; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+.container { width: 450px; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+.chat-box { height: 350px; overflow-y: auto; border: 1px solid #eee; padding: 15px; display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px; background: #fafafa; }
+.message { padding: 10px 15px; border-radius: 18px; max-width: 80%; font-size: 14px; line-height: 1.4; }
+.user { background: #007bff; color: white; align-self: flex-end; }
+.bot { background: #e9e9eb; color: #333; align-self: flex-start; }
+form { display: flex; gap: 8px; }
+input { flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 25px; outline: none; }
+button { background: #007bff; color: white; border: none; padding: 0 20px; border-radius: 25px; cursor: pointer; }
